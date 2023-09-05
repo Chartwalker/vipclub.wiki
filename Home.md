@@ -22,11 +22,13 @@ Außerdem wird nebenbei das `spec-File` für die yast/rpm-Welt und das `snapcraf
 
 Sollte es notwendig werden irgend etwas plattformabhängiges anzupassen, dann nur in der `./configure.sh` und dies bewirkt die Änderungen an allen Stellem im Quelltextbaum und wenn nicht passieren sollte, dann ist es meine Aufgabe die Quellen so anzupassen, daß die `./configure.sh` diese Unterschiede genau nur dort behandelt, wo es wirklich notwendig ist und nicht global. Die fertige Anwendung steht dann wieder im `./install` Ordner und kann dann mit tar und gzip gepackt werden
 
-* Am 11.08.23 habe ich das `./configure.sh` in Volarodeo erheblich erweitert und werde dies hier auch und in die anderen Projekte später ebenso einbauen.
+* Am 11.08.23 habe ich das `./configure.sh` im Projekt Volarodeo erheblich erweitert und werde dies hier auch und in die anderen Projekte später ebenso einbauen.
 
 * Bis es eine vorzeigbare, getestete GUI gibt können schon durchaus noch 4 Wochen ins Land gehen, da ich wegen den nervigen "Tokens" mir Lust gründlich vergangen war überhaupt irgendwas in der opensource-Welt zu machen. Inzwischen ist der Wutanfall abgeklungen, aber gut 2 Jahre Stillstand hat es verursacht - nicht mein Problem.
 
 * Aus aktuellen Anlaß ist das Projekt VipCLub ind er Timeline wieder vorgerückt und es werden zunächst die Änderungen an der 'configure.sh' eingebaut.
 
-*  Bei Anregungen und Wünschen sich einfach melden.
+* Aktuell ist die Einbindung einer solaren Energieversorgung das vordringliche Thema und IoT eher nachrangig.
+
+* Bei Anregungen und Wünschen sich einfach melden.
 
