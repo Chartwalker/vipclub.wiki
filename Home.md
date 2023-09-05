@@ -4,13 +4,13 @@ ich werde den Code in englischer Sprache verfassen, aber möchte die Doku und da
 
 Es gibt heute eine Menge moderne Möglichkeiten ganze Webseiten bei Google Translator in Echtzeit zu übersetzen.
 
-Insofern kann jeder diese Seite bei [Google-Übersetzer](https://github-com.translate.goog/Chartwalker/vipclub?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=de&_x_tr_pto=wapp)
+Insofern kann jeder diese Seite bei `[Google-Übersetzer](https://github-com.translate.goog/Chartwalker/vipclub?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=de&_x_tr_pto=wapp)`
 in deutsch oder auch jeder anderen Sprache ansehen.
 ## Quick-Log
 
 * VipClub ist gerade im Aufbau, also bitte ich noch um etwas Geduld bis wenigstes 10% der endgültigen Funktionalität für die Version 0.2 realisiert sind und dann gibt es eine entsprechende MINOR-Version.
 
-* Kompiliert wird die Software mit `./configure.sh` und dann `make`. `source ./configure.sh`. 
+* Kompiliert wird die Software mit `source ./configure.sh` und dann `make`.
 
 Autoconf und anderer Krampf, der einem schnell über den Kopf wächst, wird hier nicht eingebaut. Das Script `./configure.sh` liest Systemvariablen und vordefinierte Anfangzustände aus und erzeugt günstige Startwerte, optimale Parameter und alle default Werte, da dann die Anwendung später überschreiben kann, aber erstmal alles wohldefiniert startet.
 
