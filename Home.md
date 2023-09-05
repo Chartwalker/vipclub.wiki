@@ -4,8 +4,8 @@ ich werde den Code in englischer Sprache verfassen, aber möchte die Doku und da
 
 Es gibt heute eine Menge moderne Möglichkeiten ganze Webseiten bei Google Translator in Echtzeit zu übersetzen.
 
-Insofern kann jeder diese Seite bei Google-Übersetzer` [Insofern kann jeder diese Seite bei Google-Übersetzer Übersetzung in englische Sprache in deutsch oder auch jeder anderen Sprache ansehen.](https://github-com.translate.goog/Chartwalker/vipclub?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=de&_x_tr_pto=wapp)
-in deutsch oder auch jeder anderen Sprache ansehen.
+[Insofern kann jeder diese Seite bei Google-Übersetzer Übersetzung in englische Sprache in deutsch oder auch jeder anderen Sprache ansehen.](https://github-com.translate.goog/Chartwalker/vipclub?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=de&_x_tr_pto=wapp)
+
 ## Quick-Log
 
 * VipClub ist gerade im Aufbau, also bitte ich noch um etwas Geduld bis wenigstes 10% der endgültigen Funktionalität für die Version 0.2 realisiert sind und dann gibt es eine entsprechende MINOR-Version.
