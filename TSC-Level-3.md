@@ -1,3 +1,5 @@
+## Quick-Log
+
 * **10.09.2023** Es ist leider amtlich das Cygwin in der bekannten Form nicht mehr unter Windows7 laufen wird, also alles mit Windows10 gebaut werden muss, aber weiter in der Hoffnung auf Windows7 lauffähig zu sein. Cygwin ist essentiell für Windowsnutzer und bleibt weiter wichtig, also war die Aufgabe die zwei verbleibenden Entwicklungsrechner mit Windows10 mit neuer Cygwin-Installation zu versehen, dann je einen Rechner mit KDE Neon und einen Rechner mit Opensuse auszustatten und alles das neue Level3 vom TSC-Tool zu aktualisieren, wie es bei volarodeo bereits angefangen wurde.
 
 * Aktuell wird noch viel mit UML entworfen, was nicht online passiert und wieder mal unter Windows 10 nicht starten will, also wieder mal ein Linuxsystem aushelfen muss. Es wird entworfen und noch wenig implementiert, denn 80% ist Entwurfsarbeit und 20% coden, aber der Code kommt die nächsten Wochen noch hier an.
@@ -26,3 +28,16 @@
 * Also braucht es später die stable-premium für gewerbliche Anwender mit Support und erweiterter Funktionalität für B2B im ISO9000-Context.
 
 * Ergo musste die Makefile-Hierarchie und die Lage der gui-Quellen auch nachgezogen werden, weil sich das bewährt hatte, weil es einfach nur noch zwei Befehle braucht, um alles neu zu bauen und das kann dann auch noch ein cron-job erledigen.
+
+Autoconf und anderer Krampf, der einem schnell über den Kopf wächst, wird hier nicht eingebaut. Das Script `./configure.sh` liest Systemvariablen und vordefinierte Anfangzustände aus und erzeugt günstige Startwerte, optimale Parameter und alle default Werte, da dann die Anwendung später überschreiben kann, aber erstmal alles wohldefiniert startet.
+
+Die Bezeichner sind von links (abstrakt und allgemein) nach rechts (konkret und detailiert) geordnet und kommentiert. Auf diese Weise ergibt sich bei alphabetischer Sortierung auch eine sachliche Ordnung. 
+
+Die `./configure.sh` baut auch zwei Files und zwar ein `./src/config.mk` welches in alle Makefiles und ein `./src/config.h` was in alle Toplevel-Headerfiles eingebunden wird und die Plattformabhängigkeiten behandelt, die glib nicht ohne etwas Hilfe selbst klären kann, also falls überhaupt mal Probleme auftreten sollte. Die Header-Files werden durch das Makefile in das spätere include-Verzeichnis kopiert.
+
+Außerdem wird nebenbei das `spec-File` für die yast/rpm-Welt und das `snapcraft.yaml` für die snap/deb-Welt erzeugt. 
+
+Sollte es notwendig werden irgend etwas plattformabhängiges anzupassen, dann nur in der `./configure.sh` und dies bewirkt die Änderungen an allen Stellem im Quelltextbaum und wenn nicht passieren sollte, dann ist es meine Aufgabe die Quellen so anzupassen, daß die `./configure.sh` diese Unterschiede genau nur dort behandelt, wo es wirklich notwendig ist und nicht global. Die fertige Anwendung steht dann wieder im `./install` Ordner und kann dann mit tar und gzip gepackt werden
+
+* **11.08.23 ** Ich habe das `./configure.sh` im Projekt erheblich erweitert und werde dies auch in die anderen Projekte später ebenso einbauen.
+
