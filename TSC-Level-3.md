@@ -39,5 +39,5 @@ Außerdem wird nebenbei das `spec-File` für die yast/rpm-Welt und das `snapcraf
 
 Sollte es notwendig werden irgend etwas plattformabhängiges anzupassen, dann nur in der `./configure.sh` und dies bewirkt die Änderungen an allen Stellem im Quelltextbaum und wenn nicht passieren sollte, dann ist es meine Aufgabe die Quellen so anzupassen, daß die `./configure.sh` diese Unterschiede genau nur dort behandelt, wo es wirklich notwendig ist und nicht global. Die fertige Anwendung steht dann wieder im `./install` Ordner und kann dann mit tar und gzip gepackt werden
 
-* **11.08.23 ** Ich habe das `./configure.sh` im Projekt erheblich erweitert und werde dies auch in die anderen Projekte später ebenso einbauen.
+* **11.08.23** Ich habe das `./configure.sh` im Projekt erheblich erweitert und werde dies auch in die anderen Projekte später ebenso einbauen.
 
