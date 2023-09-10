@@ -8,7 +8,11 @@ Es gibt heute eine Menge moderne Möglichkeiten ganze Webseiten bei Google Trans
 
 ## Quick-Log
 
-* **10.09.2023** Es ist amtlich das Cygwin in der bekannten Form nicht mehr unter Windows7 laufen wird, aber Cygwin essentiell für Windowsnutzer ist und weiter wichtig bleibt, also war die Aufgabe die zwei verbleibenden Entwicklungsrechner mit Windows10 mit neuer Cygwin-Installation zu versehen, dann je ein Rechner mit KDE Neon und einm Rechner mit Opensuse auf das neue Repository zu aktualisieren und das TSC-Tool auf den Stand zu bringen, der bei volarodeo bereits angefangen wurde. Es hat sich nicht bewährt mit allzu viel Shell-Tricks und Funktionen das Script zu kürzen, sondern oben alles einmal für das Zielsystem zu setzen und dann nach unten hin nur verknüpfen und ausgeben und allen neuen Projekte auf dem aktuellen Level aufzubauen. Das heißt die Makefiles sind alle nur für das aktuelle Verzeichnis zuständig, rufen aber die darunter liegenden Ebenen  per .PHONY Targets auf.
+* **10.09.2023** Es ist leider amtlich das Cygwin in der bekannten Form nicht mehr unter Windows7 laufen wird, also alles mit Windows10 grbaut werden muss in der Hoffnung auf Windows7 weiter lauffähig zu sein. Cygwin ist essentiell für Windowsnutzer und bleibt weiter wichtig, also war die Aufgabe die zwei verbleibenden Entwicklungsrechner mit Windows10 mit neuer Cygwin-Installation zu versehen, dann je ein Rechner mit KDE Neon und einm Rechner mit Opensuse auf das neue Repository zu aktualisieren und das TSC-Tool auf den Stand zu bringen, der bei volarodeo bereits angefangen wurde. 
+
+* Aktuell wird viel mit UML entworfen, was nicht online passert und recht wenig implementiert, kommt aber die nächsten Wochen alles noch hier an.
+
+* Es hat sich nicht bewährt mit allzu viel Shell-Tricks und Funktionen das TSC-Script zu kürzen, sondern oben alles einmal für das Zielsystem zu setzen und dann nach unten hin nur verknüpfen und ausgeben und bei allen neuen Projekte auf dem aktuellen Level aufzubauen. Das heißt die Makefiles sind alle nur für das aktuelle Verzeichnis zuständig, rufen aber die darunter liegenden Ebenen  per .PHONY Targets auf. Folgende .PHONY Targets gibt es ab Level 3. Es wird versucht die Makefile automatisch zu generieren, aber ob das gelingt ist fraglich.
 
 > * all - baut einfach alles in einem Durchlauf für den aktuellen Host, Tests werden in Log-files geschrieben. (Standard)
 > * clean - räumt auf
