@@ -6,10 +6,11 @@
 
 * Es hat sich auch nicht bewährt mit allzu viel Tricks und Funktionen das TSC-Script zu kürzen, sondern oben wird alles einmal für das Zielsystem gesetzt und dann nach unten hin nur noch verknüpft und ausgegeben. Das geht sehr schnell ist sehr gut zu debuggen und bei allen neuen Projekte wird auf dem aktuellen Level aufgebaut. 
 
-* Das heißt die Makefiles sind alle nur für das aktuelle Verzeichnis zuständig, rufen aber die darunter liegenden Ebenen  per .PHONY Targets auf. Folgende .PHONY Targets gibt es ab Level 3. Es wird erst später versucht auch die Makefile automatisch zu generieren, aber ob das durchgängig gelingt ist fraglich, weil doch nicht viel gleich ist und mergen mit Makefile.in entsprechend fehleranfällig. Das lasse ich mal lieber sein.
+* Das heißt die Makefiles sind alle nur für das aktuelle Verzeichnis zuständig, rufen aber die darunter liegenden Ebenen  per .PHONY Targets auf. Folgende .PHONY Targets gibt es ab Level 3. Es wird erst später versucht auch die Makefile automatisch zu generieren, aber ob das durchgängig gelingt ist fraglich, weil doch nicht viel gleich ist und mergen mit Makefile.in entsprechend fehleranfällig. Das lasse ich mal lieber sein. PHONY's die noch nicht fertig sind geben kein Echo, aber auch keine Fehlermeldung. Problem ist oft bei doc, daß auf manchen System kein dot oder webdot bzw Latex installiert ist und dann die Doku nicht optimal aussieht. Ich empfehle unter Windows XAMMP zu installieren und die Online-Doku zu nutzen - das erspart viel Installationsstress. Den Tomcat besser ausgeschaltet lassen und die Erweiterung gd in der php.ini im XAMPP einschalten, sonst sieht man keine oder nur sehr wenige Grafiken. Das ist auch neu im Level 3.
 
 > * **all** - baut einfach alles in einem Durchlauf für den aktuellen Host, Tests werden in Log-files geschrieben. (Standard)
 > * clean - räumt auf
+> * **doc** - erstellt mit Doxygen und Scripten eine Dokumentation
 > * **cli** - compiliert die Konsolenanwendungen
 > * **gui** - compiliert die graphischen Benutzeroberflächen
 > * **cgi** - compiliert und überträgt die Serverdateien in ein Uploadverzeichnis und aktualisiert die Datenbanken. Den Rest erledigt Ansible.
