@@ -8,22 +8,26 @@ Es gibt heute eine Menge moderne Möglichkeiten ganze Webseiten bei Google Trans
 
 ## Quick-Log
 
-* **10.09.2023** Es ist leider amtlich das Cygwin in der bekannten Form nicht mehr unter Windows7 laufen wird, also alles mit Windows10 grbaut werden muss in der Hoffnung auf Windows7 weiter lauffähig zu sein. Cygwin ist essentiell für Windowsnutzer und bleibt weiter wichtig, also war die Aufgabe die zwei verbleibenden Entwicklungsrechner mit Windows10 mit neuer Cygwin-Installation zu versehen, dann je ein Rechner mit KDE Neon und einm Rechner mit Opensuse auf das neue Repository zu aktualisieren und das TSC-Tool auf den Stand zu bringen, der bei volarodeo bereits angefangen wurde. 
+* **10.09.2023** Es ist leider amtlich das Cygwin in der bekannten Form nicht mehr unter Windows7 laufen wird, also alles mit Windows10 gebaut werden muss, aber weiter in der Hoffnung auf Windows7 lauffähig zu sein. Cygwin ist essentiell für Windowsnutzer und bleibt weiter wichtig, also war die Aufgabe die zwei verbleibenden Entwicklungsrechner mit Windows10 mit neuer Cygwin-Installation zu versehen, dann je einen Rechner mit KDE Neon und einen Rechner mit Opensuse auszustatten und alles das neue Level3 vom TSC-Tool zu aktualisieren, wie es bei volarodeo bereits angefangen wurde.
 
-* Aktuell wird viel mit UML entworfen, was nicht online passert und recht wenig implementiert, kommt aber die nächsten Wochen alles noch hier an.
+* Aktuell wird noch viel mit UML entworfen, was nicht online passiert und wieder mal unter Windows 10 nicht starten will, also wieder mal ein Linuxsystem aushelfen muss. Es wird entworfen und noch wenig implementiert, denn 80% ist Entwurfsarbeit und 20% coden, aber der Code kommt die nächsten Wochen noch hier an.
 
-* Es hat sich nicht bewährt mit allzu viel Shell-Tricks und Funktionen das TSC-Script zu kürzen, sondern oben alles einmal für das Zielsystem zu setzen und dann nach unten hin nur verknüpfen und ausgeben und bei allen neuen Projekte auf dem aktuellen Level aufzubauen. Das heißt die Makefiles sind alle nur für das aktuelle Verzeichnis zuständig, rufen aber die darunter liegenden Ebenen  per .PHONY Targets auf. Folgende .PHONY Targets gibt es ab Level 3. Es wird versucht die Makefile automatisch zu generieren, aber ob das gelingt ist fraglich.
+* Es hat sich auch nicht bewährt mit allzu viel Tricks und Funktionen das TSC-Script zu kürzen, sondern oben wird alles einmal für das Zielsystem gesetzt und dann nach unten hin nur noch verknüpft und ausgegeben. Das geht sehr schnell ist sehr gut zu debuggen und bei allen neuen Projekte wird auf dem aktuellen Level aufgebaut. 
+
+* Das heißt die Makefiles sind alle nur für das aktuelle Verzeichnis zuständig, rufen aber die darunter liegenden Ebenen  per .PHONY Targets auf. Folgende .PHONY Targets gibt es ab Level 3. Es wird erst später versucht auch die Makefile automatisch zu generieren, aber ob das durchgängig gelingt ist fraglich, weil doch nicht viel gleich ist und mergen mit Makefile.in entsprechend fehleranfällig. Das lasse ich mal lieber sein.
 
 > * all - baut einfach alles in einem Durchlauf für den aktuellen Host, Tests werden in Log-files geschrieben. (Standard)
 > * clean - räumt auf
+> * cli - compiliert die Konsolenanwendungen
+> * gui - compiliert die graphischen Benutzeroberflächen
+> * cgi - compiliert und überträgt die Serverdateien in ein Uploadverzeichnis und aktualisiert die Datenbanken. Den Rest erledigt Ansible.
 > * distclean - räumt auf zum Paketbau
-> * distrib - baut alle Pakete (u.U. sehr zeitauswendig)
-> * libs - baut alle Bibliotheken und kopiert diese in das Wurzelverzeichnis ./lib
-> * includes - kopiert alle Header-Files relativ zum Binry an die spätere Position
-> * test - baut die Testbenches und die Debugversionen
+> * distrib - baut alle Pakete (u.U. sehr zeitaufwendig)
+> * libs - baut alle Bibliotheken und kopiert diese in das Wurzelverzeichnis der Bibliotheken ./lib (ohne s) bezogen auf die Projek-Root.
+> * includes - kopiert alle Header-Files relativ zum Binry an die spätere Position - hier ./include (ohne s) bezogen auf die Projek-Root.
+> * test - baut die Testbenches und die Debugversionen. Testbenches werden bei clean und distclean gelöscht und nicht jedesmal neu gebaut und haben ein _tb nach dem Namen, analog die _dbg für die Debugversionen - früher war es ein Präfix - hat sich aber nicht wirklich bewährt - man sucht dann wieder erst mal - so steht alles zusammen, was zusammen gehört.
 
-
-* Die Versionsnummer wird dann auch in die config.h und config.mk übernommen damit eine spätere Anwendung selbst prüfen kann nicht mit veralteten configure.sh scripts gebaut oder modifizierte worden zu sein und das ist wichtig weil der Pfad der Quellen und Binaries bei allen gleichen leveln auch gleich ist. Die Quellen befinden sich alle unter src und bei Make wird das header-file relativ zum Binary genau so angeordnet wie es später im installierten System auch wäre. Auf diese Weise wird ein altes Problem gefixt, daß der Paketbau und Test abhängig vom Bildhost wäre. Damit brauchen wir zum Paketbau keine Virtualisierung wie docker und co.
+* Die TSC-Levelnummer wird dann auch in die config.h und config.mk übernommen damit eine spätere Anwendung selbst prüfen kann nicht mit veralteten configure.sh scripts gebaut oder modifiziert worden zu sein und das ist wichtig weil der Pfad der Quellen und Binaries bei allen gleichen leveln auch gleich ist und aus Stabilitätsgründen hart einkompliert wird. Die Quellen befinden sich alle unter src und bei make wird das header-file relativ zum Binary genau so angeordnet wie es später im installierten System auch wäre. Auf diese Weise wird ein altes Problem gefixt, daß der Paketbau und Test stark abhängig vom Bildhost war. Damit brauchen wir zum Paketbau keine Virtualisierung wie docker und co und unter Cygwin fühlt sich alles wie unter Linux an. "Die Illusion einer Ordnung soll nicht grundlos zerstört werden" - sagt die DIN-VDE - der beste Satz in der ganzen Normensammlung, fast wie bei Goethe. :-)
 
 * Somit ist für die Zukunft auch abgesichert, daß alles was open-source ist und bleibt mit voll funktionsfähigen headerfile ausgestattet ist, die eine open source Erweiterung ermöglicht gegen alle plugins sauber zu kompilieren, die Teile, die nicht open source sind, aber in Binärform der Allgemeinheit zur Verfügung stehen sollen und diese Plugins wiederum in drei Varianten community-stable, community-devel für Privatanwender und Studenten ohne Support, jedoch mit allen sinnvoll nutzbaren Basisfunktionalitäten, denn ich mag ja auch keine verkrüppelten Anwendungen, also mute ich das auch niemand zu, denn ihr wisst "Karma is a bitch".
 
