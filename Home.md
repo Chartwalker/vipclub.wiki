@@ -8,6 +8,21 @@ Es gibt heute eine Menge moderne Möglichkeiten ganze Webseiten bei Google Trans
 
 ## Quick-Log
 
+* **10.09.2023** Es ist amtlich das Cygwin in der bekannten Form nicht mehr unter Windows7 laufen wird, also war die Aufgabe die zwei verbleibenden Entwicklungsrechner mit Windows10 mit neuer Cygwin-Installation zu versehen, dann ein KDE Neon und eine Opensuse auf das neue Repository zu aktulatisieren und das TSC-Tool auf den Stand zu bringen, der bei volarodeo bereits angefangen wurde. 
+
+Die Versionsnummer wird dann auch in die config.h und config.mk übernommen damit eine spätere Anwendung selbst prüfen kann nicht mit veralteten configure.sh scripts gebaut oder modifizierte worden zu sein und das ist wichtig weil der Pfad der Quellen und Binaries bei allen gleichen leveln auch gleich ist. Die Quellen befinden sich alle unter src und bei Make wird das header-file relativ zum Binary genau so angeordnet wie es später im installierten System auch wäre. Auf diese Weise wird ein altes Problem gefixt, daß der Paketbau und Test abhängig vom Bildhost wäre. Damit brauchen wir zum Paketbau keine Virtualisierung wie docker und co.
+
+Somit ist für die Zukunft auch abgesichert, daß alles was open-source ist und bleibt mit voll funktionsfähigen headerfile ausgestattet ist, die eine open source Erweiterung ermöglicht gegen alle plugins sauber zu kompilieren, die Teile, die nicht open source sind, aber in Binärform der Allgemeinheit zur Verfügung stehen sollen und diese Plugins wiederum in drei Varianten community-stable, community-devel für Privatanwender und Studenten ohne Support, jedoch mit allen sinnvoll nutzbaren Basisfunktionalitäten, denn ich mag ja auch keine verkrüppelten Anwendungen, also mute ich das auch niemand zu, denn ihr wisst "Karma is a bitch".
+
+Die Basisfunktionalität soll für den Privatanwender (B2C) ohne Leidensdruck und ohne Zeitbeschränkungen voll nutzbar sein. Ich will aber nicht, daß gewerbliche Anwender die Software als ihre Assets verkaufen und wir dann als Community den ständigen Aufwand und den Ärger auf unserer Seite haben. Unsere Lebenszeit ist beschränkt und es muss einen Energieausgleich geben. Die Community-Versionen haben nun mal das Potential schnell in der Funktionalität zu wachsen und die um ein Vielfaches aufwändigeren Funktionalitäten, die nur gewerbliche Nutzer brauchen würde 10% weitere Funtionälität haben, aber 90% unserer Zeit in Anspruch nehmen, wie zum Beispiel alles was Lagerhaltung, Wartungsintervalle, "self-care" und "shop-systeme" betrifft. Das braucht der Privatanwender alles nicht, macht aber ernormen Aufwand und das geht nicht gratis.
+
+Also braucht es später die stable-premium für gewerbliche Anwender mit Support und erweiterter Funktionalität für B2B im ISO9000-Context.
+
+Ergo musste die Makefile-Hierarchie und die Lage der gui-Quellen auch nachgezogen werden, weil sich das bewährt hatte, weil es einfach nur noch zwei Befehle braucht, um alles neu zu bauen und das kann dann auch noch ein cron-job erledigen.
+
+
+***
+
 * VipClub ist gerade im Aufbau, also bitte ich noch um etwas Geduld bis wenigstes 10% der endgültigen Funktionalität für die Version 0.2 realisiert sind und dann gibt es eine entsprechende MINOR-Version.
 
 * Kompiliert wird die Software mit `source ./configure.sh` und dann `make`.
