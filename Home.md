@@ -16,16 +16,16 @@ Es gibt heute eine Menge moderne Möglichkeiten ganze Webseiten bei Google Trans
 
 * Das heißt die Makefiles sind alle nur für das aktuelle Verzeichnis zuständig, rufen aber die darunter liegenden Ebenen  per .PHONY Targets auf. Folgende .PHONY Targets gibt es ab Level 3. Es wird erst später versucht auch die Makefile automatisch zu generieren, aber ob das durchgängig gelingt ist fraglich, weil doch nicht viel gleich ist und mergen mit Makefile.in entsprechend fehleranfällig. Das lasse ich mal lieber sein.
 
-> * all - baut einfach alles in einem Durchlauf für den aktuellen Host, Tests werden in Log-files geschrieben. (Standard)
+> * **all** - baut einfach alles in einem Durchlauf für den aktuellen Host, Tests werden in Log-files geschrieben. (Standard)
 > * clean - räumt auf
-> * cli - compiliert die Konsolenanwendungen
-> * gui - compiliert die graphischen Benutzeroberflächen
-> * cgi - compiliert und überträgt die Serverdateien in ein Uploadverzeichnis und aktualisiert die Datenbanken. Den Rest erledigt Ansible.
-> * distclean - räumt auf zum Paketbau
-> * distrib - baut alle Pakete (u.U. sehr zeitaufwendig)
-> * libs - baut alle Bibliotheken und kopiert diese in das Wurzelverzeichnis der Bibliotheken ./lib (ohne s) bezogen auf die Projek-Root.
-> * includes - kopiert alle Header-Files relativ zum Binry an die spätere Position - hier ./include (ohne s) bezogen auf die Projek-Root.
-> * test - baut die Testbenches und die Debugversionen. Testbenches werden bei clean und distclean gelöscht und nicht jedesmal neu gebaut und haben ein _tb nach dem Namen, analog die _dbg für die Debugversionen - früher war es ein Präfix - hat sich aber nicht wirklich bewährt - man sucht dann wieder erst mal - so steht alles zusammen, was zusammen gehört.
+> * **cli** - compiliert die Konsolenanwendungen
+> * **gui** - compiliert die graphischen Benutzeroberflächen
+> * **cgi** - compiliert und überträgt die Serverdateien in ein Uploadverzeichnis und aktualisiert die Datenbanken. Den Rest erledigt Ansible.
+> * **distclean** - räumt auf zum Paketbau
+> * **distrib** - baut alle Pakete (u.U. sehr zeitaufwendig)
+> * **libs** - baut alle Bibliotheken und kopiert diese in das Wurzelverzeichnis der Bibliotheken ./lib (ohne s) bezogen auf die Projek-Root.
+> * **includes** - kopiert alle Header-Files relativ zum Binry an die spätere Position - hier ./include (ohne s) bezogen auf die Projek-Root.
+> * **test** - baut die Testbenches und die Debugversionen. Testbenches werden bei clean und distclean gelöscht und nicht jedesmal neu gebaut und haben ein _tb nach dem Namen, analog die _dbg für die Debugversionen - früher war es ein Präfix - hat sich aber nicht wirklich bewährt - man sucht dann wieder erst mal - so steht alles zusammen, was zusammen gehört.
 
 * Die TSC-Levelnummer wird dann auch in die config.h und config.mk übernommen damit eine spätere Anwendung selbst prüfen kann nicht mit veralteten configure.sh scripts gebaut oder modifiziert worden zu sein und das ist wichtig weil der Pfad der Quellen und Binaries bei allen gleichen leveln auch gleich ist und aus Stabilitätsgründen hart einkompliert wird. Die Quellen befinden sich alle unter src und bei make wird das header-file relativ zum Binary genau so angeordnet wie es später im installierten System auch wäre. Auf diese Weise wird ein altes Problem gefixt, daß der Paketbau und Test stark abhängig vom Bildhost war. Damit brauchen wir zum Paketbau keine Virtualisierung wie docker und co und unter Cygwin fühlt sich alles wie unter Linux an. "Die Illusion einer Ordnung soll nicht grundlos zerstört werden" - sagt die DIN-VDE - der beste Satz in der ganzen Normensammlung, fast wie bei Goethe. :-)
 
