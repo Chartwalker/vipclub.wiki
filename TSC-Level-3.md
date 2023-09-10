@@ -1,6 +1,9 @@
 ## Quick-Log
 
-* **10.09.2023** Es ist leider amtlich das Cygwin in der bekannten Form nicht mehr unter Windows7 laufen wird, also alles mit Windows10 gebaut werden muss, aber weiter in der Hoffnung auf Windows7 lauffähig zu sein. Cygwin ist essentiell für Windowsnutzer und bleibt weiter wichtig, also war die Aufgabe die zwei verbleibenden Entwicklungsrechner mit Windows10 mit neuer Cygwin-Installation zu versehen, dann je einen Rechner mit KDE Neon und einen Rechner mit Opensuse auszustatten und alles das neue Level3 vom TSC-Tool zu aktualisieren, wie es bei volarodeo bereits angefangen wurde.
+* **10.09.2023** 
+* Es gab einige Grundsatzentscheidungen in der Level 3. Den Support für Glade habe ich entfernt. Es läuft einfach nicht wirklich rund und wenn Glade erst einmal gründlich durch einander geraten ist, dann ist es schwer da Fehler zu finden. Der ursprünlich geplane Support für Python fällt aus, weil die Art der Fehlerbehandlung und die Performance nicht passt. Dafür gibt es nun einen Support für den Raspberry Nano und diverse WLAN-Cntroller für DMX als dezentrale Mess- und Überwachungseinheit ohne viel Verdrahterei.
+
+* Es ist leider amtlich das Cygwin in der bekannten Form nicht mehr unter Windows7 laufen wird, also alles mit Windows10 gebaut werden muss, aber weiter in der Hoffnung auf Windows7 lauffähig zu sein. Cygwin ist essentiell für Windowsnutzer und bleibt weiter wichtig, also war die Aufgabe die zwei verbleibenden Entwicklungsrechner mit Windows10 mit neuer Cygwin-Installation zu versehen, dann je einen Rechner mit KDE Neon und einen Rechner mit Opensuse auszustatten und alles das neue Level3 vom TSC-Tool zu aktualisieren, wie es bei volarodeo bereits angefangen wurde.
 
 * Aktuell wird noch viel mit UML entworfen, was nicht online passiert und wieder mal unter Windows 10 nicht starten will, also wieder mal ein Linuxsystem aushelfen muss. Es wird entworfen und noch wenig implementiert, denn 80% ist Entwurfsarbeit und 20% coden, aber der Code kommt die nächsten Wochen noch hier an.
 
