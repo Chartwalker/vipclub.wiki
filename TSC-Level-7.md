@@ -1,5 +1,8 @@
 ## Quick-Log
 
+* **18.09.2023** 
+* Letzte Woche habe ich den KDE Neon Rechner rausgekickt, weil das Ugrade auf gtkmm-4.0 überhaupt nicht funktioniert hat. Der Rechner läuft jetzt auf Majaro Linux, ist soweit mit allen Tools und neuesten Bibliotheken bestückt, läuft sehr stabil und von dem aus schreibe ich gerade. Das ist nach einigen Neustarts wegen Update etwa hakelig, aber dann, wenn es erstmal alles installiert ist ein ganz anderes arbeiten - sehr flüssig, reicht zwar nicht an OpenSuSE ran, aber immer noch besser als alle Debian-Systeme mit ihrer "Abhängigkeitsreligion" und davon haben sich die ARCH-Linux freigemacht und immer die neuestens Bibliotheken drin und schleppen den alten Mist garnicht erst mit. Das setzt zwar jetzt die Entwickler und Paketbauer unter Druck, aber das Leben ist ein Fluß, also auch die Programmierleben ein Fluß und wer will schon alte Software mit ihren Macken pflegen - eben!
+
 * **10.09.2023** 
 * Es gab einige Grundsatzentscheidungen in der Level 3. Den Support für Glade habe ich entfernt. Es läuft einfach nicht wirklich rund und wenn Glade erst einmal gründlich durch einander geraten ist, dann ist es schwer da Fehler zu finden. Der ursprünlich geplane Support für Python fällt aus, weil die Art der Fehlerbehandlung und die Performance nicht passt. Dafür gibt es nun einen Support für den Raspberry Nano und diverse WLAN-Cntroller für DMX als dezentrale Mess- und Überwachungseinheit ohne viel Verdrahterei.
 
