@@ -12,15 +12,15 @@ Es gibt heute eine Menge moderne Möglichkeiten ganze Webseiten bei Google Trans
 
 ***
 
-* VipClub ist gerade im Aufbau, also bitte ich noch um etwas Geduld bis wenigstes 10% der endgültigen Funktionalität für die Version 0.2 realisiert sind und dann gibt es eine entsprechende MINOR-Version.
+* Das Projekt VipClub ist gerade im Aufbau, also bitte ich noch um etwas Geduld bis wenigstes 10% der endgültigen Funktionalität für die Version 0.2 realisiert sind und dann gibt es eine entsprechende MINOR-Version.
 
-* Kompiliert wird die Software mit `source ./configure.sh` und dann `make`. Weitere Infos siehe TSC Level 3 in der Sidebar.
+* Kompiliert wird die Software mit `source ./configure.sh` und dann `make`. Weitere Infos siehe akt. TSC Level 7 in der Sidebar.
 
-* Bis es eine vorzeigbare, getestete GUI gibt können schon durchaus noch 4 Wochen ins Land gehen, da ich wegen den nervigen "Tokens" mir Lust gründlich vergangen war überhaupt irgendwas in der opensource-Welt zu machen. Inzwischen ist der Wutanfall abgeklungen, aber gut 2 Jahre Stillstand hat es verursacht - nicht mein Problem.
+* Bis es eine vorzeigbare, getestete GUI gibt, können schon durchaus noch 4 Wochen ins Land gehen, da ich wegen den nervigen "Tokens" mir Lust gründlich vergangen war überhaupt noch irgendwas in der opensource-Welt zu machen. Inzwischen ist der Wutanfall etwas abgeklungen, aber gut 2 Jahre Stillstand hat es verursacht - nicht mein Problem.
 
-* Aus aktuellen Anlaß ist das Projekt VipCLub ind er Timeline wieder vorgerückt und es werden zunächst die Änderungen an der 'configure.sh' eingebaut.
+* Aus aktuellen Anlaß ist das Projekt VipCLub in der Timeline wieder mal vorgerückt und es werden zunächst die Änderungen an der 'configure.sh' eingebaut.
 
-* Aktuell ist die Einbindung einer solaren Energieversorgung das vordringliche Thema und IoT eher nachrangig.
+* Aktuell ist die Einbindung einer solaren Energieversorgung das vordringliche Thema und IoT eher nachrangig, aber die Umstellung von C auf C++ ist erforderlich, da in der Entwurfsphase die Notwendigkeit der Modularisierung erkennbar war und da hat C++ nun mal auf Trümpfe in einer Hand. Wenn ich mit C++ ein Jahr weniger im Code suchen muss und damit eher fertig bin, dann sind in dem Jahr die Rechner schon wieder, um ein Stück schneller geworden, was vorher der Vorsprung von C  gegenüber C++ war und ich habe immer noch ein gut lesbares, modulares Programm, also habe ich mich entschieden ALLES ohne Ausnahme in C++, PHP und MySQL zu realisieren. PHP macht die Benutzereingaben, MySQL die Ablage der Profile und C++ die Rechenarbeit und wenn dann wirklich mal noch mal im C++ zu langsam geht, dann wird es von C was zeitkritisches statisch dazugelinkt.
 
 * Bei Anregungen und Wünschen sich einfach melden.
 
