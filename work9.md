@@ -6,7 +6,7 @@ Das sichert ab, daß am Ende des Tages immer eine Version vorhanden ist, die ers
 
 Es sind also lokale Branches innerhalb einer Release, die halbwegs stabil arbeiten, aber nicht für jeden sichtbar sind. 
 
-Da verstecken sich kleine "hello_button_tb.cc" und "hello_callback_tb.cc", um neue Testbench-Features zu testen, die dann vor dem finalen commit eines Milestone entweder für alle eingebaut oder für alle entfernt werden, anschließend wird der Milestone erhöht und mit Jahreswechsel wieder auf 1 gesetzt, wobei 0 der Vorjahresstand wäre und alles andere befindet sich ja im Repository in der History. Dieses Jahr ging es nach zwei Jahren selbst verordneter Zwangspause wegen nervigen Tickets erst wieder im September los, was aber genug Zeit gab weiter am Entwurf zu arbeiten. Mehr als Testfunktionen für Teilaspekte waren in der Entwurfsphase erstmal nicht nötig. Work1 bis work8 waren Übergangszustände, um von gtk auf gtkmm und von c auf c++ umzustellen.
+Da verstecken sich kleine "hello_button_tb.cc" und "hello_callback_tb.cc", um neue Testbench-Features zu testen, die dann vor dem finalen commit eines Milestone entweder für alle eingebaut oder für alle entfernt werden, anschließend wird der Milestone erhöht und mit Jahreswechsel wieder auf 1 gesetzt, wobei 0 der Vorjahresstand wäre und alles andere befindet sich ja im Repository in der History. Dieses Jahr ging es nach zwei Jahren selbst verordneter Zwangspause wegen nervigen Tickets erst wieder im September los, was aber genug Zeit gab weiter am Entwurf zu arbeiten. Mehr als Testfunktionen für Teilaspekte waren in der Entwurfsphase erstmal nicht nötig. Work1 bis work8 waren Übergangszustände der Arbeiten von vor 2 Jahren, um jetzt von gtk auf gtkmm und von c auf c++ umzustellen. Das ist weitgehend abgeschlossen. Nun muss nur noch das von c auf c++ umgebaut werden was im neuen Systen auch wieder gebraucht wird und das wird im jeweiligen Konstruktor verpackt. Deswegen konnte das erstmal auf der c-Ebene gelöscht werden.
 
 # Was ist work9?
 
@@ -14,7 +14,7 @@ Mit work9 kommt die Datenbank-Schnittstelle und die PHP-Funktion zur Verwaltung 
 
 ## Motivation
 
-Kinos und Clubs haben zu allererst mal Notlicht zu gewährleisten bevor irgend ein Gast den Raum betreten darf. Das ist das Erste was ein Filmvorführer zu kontrollieren hat. Ich habe in meiner Lehrzeit als Filmvorführer mein Taschengeld aufgebessert.
+Kinos und Clubs haben zu allererst mal Notlicht zu gewährleisten bevor irgend ein Gast den Raum betreten darf. Das ist das Erste, was ein Filmvorführer zu kontrollieren hat, anschließend kommt die USV für die EDV, Brandmeldeanlage und das Entrauchungssystem dran. Ich habe in meiner Lehrzeit als Filmvorführer mein Taschengeld aufgebessert.
 
 Kinos und Clubs haben also massiven Akku-Strombedarf, also muss man zuweilen wissen wie viel Strom verbraten werden kann bevor die Fete zu teuer wird oder bei leeren Akkus ausfällt. 
 
