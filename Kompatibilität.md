@@ -15,5 +15,15 @@
 * ### externe Controller
 * > ATMEGA 2560, als Gegenstelle
 * > Raspberry PI 4B, als Gegenstelle
+* ### Lichtsteuergeräte
+* > RGBW Controller IR-Remote (bulk)
+* > SGM Dimmerpacks analog mit Adapter
+* ### BT/LED Lautsprecher
+* > LED/BT Lightcube (Woolworth)
+* ### FM/BT Audiocontroller als Signalquelle
+* > Sunbuck M-Serie, IR-Remote
+* ### Sat/TV-Receiver als Signalquelle
+* > XORO DVB-S2
 
+* > Sunbuck MT Serie, IR Remote
 
