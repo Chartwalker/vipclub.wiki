@@ -8,6 +8,7 @@
 # Hardware Support
 * ## GEPLANT
 * ### Kommunikation
+* > PC Com und Baycom Modem
 * > Solarlog 1200, als Gegenstelle
 * > Symek TNC2, beide Richtungen
 * > Tixi Message Modem AT 56K, beide Richtungen
@@ -21,9 +22,9 @@
 * ### BT/LED Lautsprecher
 * > LED/BT Lightcube (Woolworth)
 * ### FM/BT Audiocontroller als Signalquelle
-* > Sunbuck M-Serie, IR-Remote
+* > Sunbuck MT Serie, IR Remote
 * ### Sat/TV-Receiver als Signalquelle
 * > XORO DVB-S2
 
-* > Sunbuck MT Serie, IR Remote
+
 
