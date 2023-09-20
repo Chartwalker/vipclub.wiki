@@ -1,6 +1,6 @@
 # System mit Desktop
 * ## GO
-* > Opensuse Tumbleweed + Plasma oder Openbox oder Deepin (keine Probleme bekannt, Defaultsystem)
+* > Opensuse Tumbleweed + Plasma, Openbox, Breeze dunkel oder Deepin (keine Probleme bekannt, Defaultsystem)
 * ## TEST
 * > Manjaro + KDE 
 * ## NOGO
