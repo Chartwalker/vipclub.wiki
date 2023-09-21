@@ -18,7 +18,7 @@ Es wird aber auch Premium/Business-Module geben damit das Projekt finanziert wer
 
 Zuerst die gute Nachricht - ich hasse Crippleware, also gibt es keine Crippleware, auch keine Zeitbeschränkungen, weil das nur die "Patch-Industrie" auf den Plan ruft, die neue Probleme schafft, also wird es in dem zugesicherten Grundumfang für den privaten Anwender funktionieren, wenn der private Anwender bereit ist die Software aktuell zu halten. Es wird angestrebt, daß die Updates automatisch erfolgen.
 
-Altversionen werden lokal sicher auch ohne Updates weiter funktionieren, jedoch den FTP/Cloud/Datenbankzugriff gibt es nur für ein aktuelles System - das war die schlechte Nachricht, einfach aus Sicherheitsgründen und das ist doch dann schon wieder gut, also keine Panik - es wird passen.
+Altversionen werden lokal sicher auch ohne Updates weiter funktionieren, jedoch den FTP/Cloud/Datenbankzugriff gibt es nur für ein aktuelles System - das war die schlechte Nachricht, einfach aus Sicherheitsgründen und das ist doch dann schon wieder gut, also keine Panik - es wird passen, wenn es fertig ist.
 
 ## Quick-Log
 
