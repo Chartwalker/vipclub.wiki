@@ -16,9 +16,9 @@ Der Großteil wird für private Anwender open source.
 
 Es wird aber auch Premium/Business-Module geben damit das Projekt finanziert werden kann. 
 
-Ich hasse Cripplewar, also gibt es keine Crippleware, auch keine Zeitbeschränkungen, weil das nur die "Patch-Industrie" auf den Plan ruft, also wird es in dem zugesicherten Grundumfang für den privaten Anwender funktionieren, wenn der private Anwender bereit ist die Software aktuell zu halten. Es wird angestrebt, daß die Updates automatisch erfolgen.
+Zuerst die gute Nachricht - ich hasse Crippleware, also gibt es keine Crippleware, auch keine Zeitbeschränkungen, weil das nur die "Patch-Industrie" auf den Plan ruft, die neue Probleme schafft, also wird es in dem zugesicherten Grundumfang für den privaten Anwender funktionieren, wenn der private Anwender bereit ist die Software aktuell zu halten. Es wird angestrebt, daß die Updates automatisch erfolgen.
 
-Altversionen werden lokal sicher auch ohne Updates weiter funktionieren, jedoch den FTP/Cloud/Datenbankzugriff gibt es nur für ein aktuelles System, einfach aus Sicherheitsgründen.
+Altversionen werden lokal sicher auch ohne Updates weiter funktionieren, jedoch den FTP/Cloud/Datenbankzugriff gibt es nur für ein aktuelles System - das war die schlechte Nachricht, einfach aus Sicherheitsgründen und das ist doch dann schon wieder gut, also keine Panik - es wird passen.
 
 ## Quick-Log
 
