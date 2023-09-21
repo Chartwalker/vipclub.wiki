@@ -4,7 +4,7 @@
 * ## TEST
 * > Manjaro + KDE Plasma 
 * ## NOGO
-* > Manjaro + Cinnamon (Kontraste viel zu gering, speziell für den Außeneinsatz auf dem Tablett/TV-Screen, Bottons erscheinen in Cinnamon ohne Rand, compiliert zwar, die App in sich funktioniert auch und die App stellt sich den Kontrast schon passend ein, aber das war's dann auch. Der Kontrast  des Cinnamon-Desktops. eigentlich des ganzen Systems von dunkelgrau zu sehr dunkelgrau ist für den produktiven Einsatz späterer Erweiterungen Kassensystem, Rezeptdatenbank, Buchhaltung ungeignet)
+* > Manjaro + Cinnamon (Kontraste viel zu gering, speziell für den Außeneinsatz auf dem Tablett/TV-Screen, Bottons erscheinen in Cinnamon ohne Rand, compiliert zwar, die App in sich funktioniert auch und die App stellt sich den Kontrast schon passend ein, aber das war's dann auch. Der Kontrast  des Cinnamon-Desktops. eigentlich des ganzen Systems von dunkelgrau zu sehr dunkelgrau ist für den produktiven Einsatz späterer Erweiterungen Kassensystem, Rezeptdatenbank, Buchhaltung ungeignet und extern geladene Farbprofile scheinen bei Cinnamon nicht zu greifen)
 # Hardware Support
 * ## GEPLANT
 * ### Kommunikation
