@@ -1,9 +1,12 @@
 # System mit Desktop
 * ## GO
-* > Opensuse Tumbleweed + Plasma, Openbox, Breeze dunkel oder Deepin (keine Probleme bekannt, Buildsystem)
+* > Opensuse Tumbleweed + Plasma, Openbox, Breeze dunkel oder Deepin (keine Probleme bekannt, Buildsystem, rpm-Paketbau)
+* > Cygwin64 für Win10 Ultimate und Win10 IoT (keine Probleme bekannt, Buildsystem)
+* > Dosbox mit SP9.75 für Funk-Gegenstelle (keine Probleme bekannt, Buildsystem für Uralt-PC's)
 * ## TEST
-* > Manjaro + KDE Plasma 
+* > Manjaro + KDE Plasma (Paketbau für die arch/deb/snap-Welt)
 * ## NOGO
+* > Cygwin für Win 7/8 mit 32bit/64bit (weil ein aktuelles Cygwin mindestens Win10 erfordert)
 * > Manjaro + Cinnamon (Kontraste viel zu gering, speziell für den Außeneinsatz auf dem Tablett/TV-Screen, Bottons erscheinen in Cinnamon ohne Rand, compiliert zwar, die App in sich funktioniert auch und die App stellt sich den Kontrast schon passend ein, aber das war's dann auch. Der Kontrast  des Cinnamon-Desktops. eigentlich des ganzen Systems von dunkelgrau zu sehr dunkelgrau ist für den produktiven Einsatz späterer Erweiterungen Kassensystem, Rezeptdatenbank, Buchhaltung ungeignet und extern geladene Farbprofile scheinen bei Cinnamon nicht zu greifen)
 # Hardware Support
 * ## GEPLANT
