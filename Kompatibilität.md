@@ -25,6 +25,7 @@
 * > Tixi Message Modem AT 56K, beide Richtungen
 * > Eskay SP 9.75, als Gegenstelle
 * > Baofeng VHF/UHF
+* > dnt Carat AM/FM
 * ### externe Controller
 * > ATMEGA 2560, als Gegenstelle
 * > Raspberry PI 4B, als Gegenstelle
