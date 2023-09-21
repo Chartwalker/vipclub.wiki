@@ -2,7 +2,11 @@
 * ## GO
 * > Opensuse Tumbleweed + Plasma, Openbox, Breeze dunkel oder Deepin (keine Probleme bekannt, Buildsystem, rpm-Paketbau)
 * > Cygwin64 für Win10 Ultimate und Win10 IoT (keine Probleme bekannt, Buildsystem)
-* > Dosbox mit SP9.75 für Funk-Gegenstelle (keine Probleme bekannt, Buildsystem für Uralt-PC's)
+* > Dosbox mit SP9.75 für mobile Funk-Gegenstelle (keine Probleme bekannt, Buildsystem für Uralt-PC's)
+* > Raspbery Pi 4B (keine Probleme bekannt, Buildsystem für  Raspberry)
+* ## GEPLANT
+* > Raspberry Pi Nano mit VGA Mod. (als Funk-Gegenstelle und lokal ggf. mit eingeschränktem Umfang der GUI)
+* > Commodore Amiga für mobile Funk-Gegenstelle (akt. Stillstand, weil defektes Gerät)
 * ## TEST
 * > Manjaro + KDE Plasma (Paketbau für die arch/deb/snap-Welt)
 * ## NOGO
