@@ -24,6 +24,7 @@
 * > Symek TNC2, beide Richtungen
 * > Tixi Message Modem AT 56K, beide Richtungen
 * > Eskay SP 9.75, als Gegenstelle
+* > Baofeng VHF/UHF
 * ### externe Controller
 * > ATMEGA 2560, als Gegenstelle
 * > Raspberry PI 4B, als Gegenstelle
@@ -32,10 +33,10 @@
 * > SGM Dimmerpacks analog mit Adapter
 * ### BT/LED Lautsprecher
 * > LED/BT Lightcube (Woolworth)
-* ### FM/BT Audiocontroller als Signalquelle
+* ### FM/BT Audiocontroller oder Sat/TV-Receiver als Signalquelle
 * > Sunbuck MT Serie, IR Remote
-* ### Sat/TV-Receiver als Signalquelle
 * > XORO DVB-S2
+* > NOXON Digitalradio (ggf. Sandwichkarte+Patch erforderlich)
 
 
 
