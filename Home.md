@@ -6,6 +6,16 @@ Es gibt heute eine Menge moderne Möglichkeiten ganze Webseiten bei Google Trans
 
 [Insofern kann jeder diese Seite bei Google-Übersetzer in deutsch oder auch jeder anderen Sprache ansehen.](https://github-com.translate.goog/Chartwalker/vipclub?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=de&_x_tr_pto=wapp)
 
+# Zielstellung
+
+Der Großteil wird für private Anwender open source. 
+
+Es wird aber auch Premium/Business-Module geben damit das Projekt finanziert werden kann. 
+
+Ich hasse Cripplewar, also gibt es keine Crippleware, auch keine Zeitbeschränkungen, weil das nur die "Patch-Industrie" auf den Plan ruft, also wird es in dem zugesicherten Grundumfang für den privaten Anwender funktionieren, wenn der private Anwender bereit ist die Software aktuell zu halten. Es wird angestrebt, daß die Updates automatisch erfolgen.
+
+Altversionen werden lokal sicher auch ohne Updates weiter funktionieren, jedoch den FTP/Cloud/Datenbankzugriff gibt es nur für ein aktuelles System, einfach aus Sicherheitsgründen.
+
 ## Quick-Log
 
 
