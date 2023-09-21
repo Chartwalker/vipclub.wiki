@@ -34,7 +34,11 @@ Altversionen werden lokal sicher auch ohne Updates weiter funktionieren, jedoch 
 
 * Aus aktuellen Anlaß ist das Projekt VipCLub in der Timeline wieder mal vorgerückt und es werden zunächst die Änderungen an der 'configure.sh' eingebaut.
 
-* Aktuell ist die Einbindung einer solaren Energieversorgung das vordringliche Thema und IoT eher nachrangig, aber die Umstellung von C auf C++ ist erforderlich, da in der Entwurfsphase die Notwendigkeit der Modularisierung erkennbar war und da hat C++ nun mal auf Trümpfe in einer Hand. Wenn ich mit C++ ein Jahr weniger im Code suchen muss und damit eher fertig bin, dann sind in dem Jahr die Rechner schon wieder, um ein Stück schneller geworden, was vorher der Vorsprung von C  gegenüber C++ war und ich habe immer noch ein gut lesbares, modulares Programm, also habe ich mich entschieden ALLES ohne Ausnahme in C++, PHP und MySQL zu realisieren. PHP macht die Benutzereingaben, MySQL die Ablage der Profile und C++ die Rechenarbeit und wenn dann wirklich mal noch mal im C++ zu langsam geht, dann wird es von C was zeitkritisches statisch dazugelinkt.
+* Aktuell ist die Einbindung einer solaren Energieversorgung das vordringliche Thema für den Club und IoT eher später wichtig, aber die Bibliothek kann man ja schon mal machen und die Umstellung von C auf C++ war auch erforderlich, da in der Entwurfsphase die Notwendigkeit der Modularisierung klar erkennbar war und da hat C++ nun mal alle Trümpfe in einer Hand. 
+
+Wenn ich mit C++ 1-2 Jahre weniger im Code suchen muss und damit eher fertig bin, dann sind in der Zeit die Rechner schon wieder, um ein ordentliches Stück schneller geworden, was vorher der Vorsprung von C  gegenüber C++ war und ich habe immer noch ein gut lesbares, modulares C++ Programm, also habe ich mich entschieden ALLES ohne Ausnahme in C++, BASH, PHP und MySQL zu realisieren. PHP macht die Benutzereingaben, bash die Installation und Konfiguration, MySQL die Ablage der Profile und C++ die Rechenarbeit und wenn es dann wirklich mal im C++ zu langsam geht, dann gib es C in den Memberfunktionen oder es wird dann eben von C was zeitkritisches statisch dazugelinkt oder es gibt getrennte Binaries über eine saubere Schnittstelle zu Programmteilen nur mit C-Funktionen.
+
+* Aktuell wird mit UML entworfen und deswegen hier noch wenig Code zu sehen.
 
 * Bei Anregungen und Wünschen sich einfach melden.
 
