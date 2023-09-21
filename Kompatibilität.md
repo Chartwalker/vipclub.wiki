@@ -7,6 +7,7 @@
 * ## GEPLANT
 * > Raspberry Pi Nano mit VGA Mod. (als Funk-Gegenstelle und lokal ggf. mit eingeschränktem Umfang der GUI)
 * > Commodore Amiga für mobile Funk-Gegenstelle (akt. Stillstand, weil defektes Gerät)
+* > DDR-PC's wie PC1715, BCA5120, KC85/4 für mobile Funk-Gegenstelle (akt. Stillstand, weil kein Gerät zum Test)
 * ## TEST
 * > Manjaro + KDE Plasma (Paketbau für die arch/deb/snap-Welt)
 * ## NOGO
