@@ -1,10 +1,10 @@
 # System mit Desktop
 * ## GO
-* > Opensuse Tumbleweed + Plasma, Openbox, Breeze dunkel oder Deepin (keine Probleme bekannt, Defaultsystem)
+* > Opensuse Tumbleweed + Plasma, Openbox, Breeze dunkel oder Deepin (keine Probleme bekannt, Buildsystem)
 * ## TEST
-* > Manjaro + KDE 
+* > Manjaro + KDE Plasma 
 * ## NOGO
-* > Manjaro + Cinnamon (Kontraste viel zu gering, Bottons ohne Rand, compiliert zwar, aber das war's auch)
+* > Manjaro + Cinnamon (Kontraste viel zu gering, speziell für den Außeneinsatz auf dem Tablett/TV-Screen, Bottons erscheinen in Cinnamon ohne Rand, compiliert zwar, die App in sich funktioniert auch und die App stellt sich den Kontrast schon passend ein, aber das war's dann auch. Der Kontrast  des Cinnamon-Desktops. eigentlich des ganzen Systems von dunkelgrau zu sehr dunkelgrau ist für den produktiven Einsatz späterer Erweiterungen Kassensystem, Rezeptdatenbank, Buchhaltung ungeignet)
 # Hardware Support
 * ## GEPLANT
 * ### Kommunikation
