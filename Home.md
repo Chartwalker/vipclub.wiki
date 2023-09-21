@@ -1,10 +1,14 @@
 # Willkommen - don't panic
 
-ich werde den Code in englischer Sprache verfassen, aber möchte die Doku und das WIKI in deutsch verfassen. 
+I will write the code in english language, but I would like to write the documentation and the WIKI in german language. Today, there are a lot of modern ways to translate entire web pages with Google Translator in real time.
 
+[In this respect, anyone can view this page on Google Translate in any other language.](https://github-com.translate.goog/Chartwalker/vipclub?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=de&_x_tr_pto=wapp)
+
+Ich werde den Code in englischer Sprache verfassen, aber möchte die Doku und das WIKI in deutsch verfassen. 
 Es gibt heute eine Menge moderne Möglichkeiten ganze Webseiten bei Google Translator in Echtzeit zu übersetzen.
 
-[Insofern kann jeder diese Seite bei Google-Übersetzer in deutsch oder auch jeder anderen Sprache ansehen.](https://github-com.translate.goog/Chartwalker/vipclub?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=de&_x_tr_pto=wapp)
+[Insofern kann jeder diese Seite bei Google-Übersetzer in jeder anderen Sprache ansehen.](https://github-com.translate.goog/Chartwalker/vipclub?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=de&_x_tr_pto=wapp)
+
 
 # Zielstellung
 
